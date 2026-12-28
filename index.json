@@ -47,11 +47,11 @@
       "versions": [
         {
           "version": "1.0.3",
-          "publishTimestamp": 1798487573,
+          "publishTimestamp": 1798498981,
           "source": {
             "type": "git",
             "url": "https://github.com/WindLessRuotian/st3llari-startup-screen",
-            "commit": "4a459a43634c1e574296c9650af1d8bc80551853"
+            "commit": "6988578a8d57f25ea2efe745ad5bcefde7440b20"
           },
           "engines": {
             "st3llari": ">=0.1.0"
@@ -117,11 +117,11 @@
       "versions": [
         {
           "version": "1.1.0",
-          "publishTimestamp": 1798492976,
+          "publishTimestamp": 1798498981,
           "source": {
             "type": "git",
             "url": "https://github.com/WindLessRuotian/st3llari-star-widget",
-            "commit": "8bba630495461e561ec598ef4cd4c16cdeb65b74"
+            "commit": "86f58975afe6ec244043354cc0fd9b0c6a22ad41"
           },
           "engines": {
             "st3llari": ">=0.1.0"
@@ -163,11 +163,11 @@
       "versions": [
         {
           "version": "1.0.1",
-          "publishTimestamp": 1798497330,
+          "publishTimestamp": 1798498980,
           "source": {
             "type": "git",
             "url": "https://github.com/WindLessRuotian/st3llari-holo-ui",
-            "commit": "0c25544ce1c8f7dd396bc192a80487c56af659d6"
+            "commit": "b4bd1f7c609e2eae3c0f1de9684c52fad5418068"
           },
           "engines": {
             "st3llari": ">=0.1.0"
