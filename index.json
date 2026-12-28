@@ -162,6 +162,18 @@
       },
       "versions": [
         {
+          "version": "1.2.0",
+          "publishTimestamp": 1798500527,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/WindLessRuotian/st3llari-holo-ui",
+            "commit": "e301e44e4e33c0c9a470565346f93c0baf417e6d"
+          },
+          "engines": {
+            "st3llari": ">=0.1.0"
+          }
+        },
+        {
           "version": "1.1.0",
           "publishTimestamp": 1798499664,
           "source": {
